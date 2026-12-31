@@ -1,6 +1,6 @@
 # CUTOMER_BEHAVIOR_DASHBOARD
 
-Live app: CustomerIQ
+**Live app:** [CustomerIQ](https://customer-behaviour-dashboard.streamlit.app/)
 
 1. The Problem
 Retail businesses collect a lot of customer data, but raw rows in a spreadsheet don't easily show who is buying, what they buy or when sales are strongest. Without that view, decisions about stock, marketing and offers rely largely on guesswork.
